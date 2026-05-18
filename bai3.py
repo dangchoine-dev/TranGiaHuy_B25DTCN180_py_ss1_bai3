@@ -1,0 +1,6 @@
+print("--- HỆ THỐNG TIẾP NHẬN BỆNH NHÂN ---")
+name = input("Nhập họ và tên bệnh nhân: ")
+medical_id = input("Nhập mã bệnh án (VD: BN1024): ")
+department = input("Nhập khoa/phòng khám chỉ định: ")
+print("--- PHIẾU KHÁM BỆNH ĐIỆN TỬ ---")
+print(f"Bệnh nhân: {name} – Mã BA: {medical_id} – Chuyển tới: {department}")
